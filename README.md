@@ -186,10 +186,6 @@ DELETE /notes/{id}
 
 Challa Keerthi
 
-B.Tech Student
-
-Rajiv Gandhi University of Knowledge Technologies, Basar
-
 ---
 
 ## 📌 Project Status
